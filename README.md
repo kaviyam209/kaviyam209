@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Kaviya 👋
 
-<!--
-**kaviyam209/kaviyam209** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an L3 Support Engineer and currently learning Linux, Bash, Git, GitHub, and DevOps.
 
-Here are some ideas to get you started:
+## 🌱 Currently Learning
+- Linux
+- Bash Scripting
+- Git & GitHub
+- DevOps
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📫 Connect with me
+- GitHub: https://github.com/kaviyam209
+
